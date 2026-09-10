@@ -28,7 +28,7 @@ Pulls in Hyprland + its runtime libs (hyprutils, aquamarine, hyprcursor, etc.)
 and the XDG desktop portal for screen-sharing / file-picker support.
 ```
 
-### Config
+# Config
 
 Create a config file in  `~/.config/hypr/hyprland.lua` and copy the example  template shipped in `/usr/share/hypr/hyprland.lua` to it.
 
@@ -70,7 +70,8 @@ Move the Hyprland config into the new folder:
 mv ~/.config/hypr/hyprland.lua ~/.config/ricing/hypr/hyprland.lua
 ```
 
-Now tell Hyprland to use the new config when starting the session. Edit `/usr/share/wayland-sessions/hyprland.desktop` and change its `Exec=` line to:
+Now tell Hyprland to use the new config when starting the session. 
+Edit `/usr/share/wayland-sessions/hyprland.desktop` and change its `Exec=` line to:
 
 ```ini
 Exec=/usr/bin/start-hyprland -- --config /home/<username>/.config/ricing/hypr/hyprland.lua
@@ -108,27 +109,7 @@ nvidia-hibernate.service
 nvidia-resume.service
 ```
 
-
 ```text
 Handle GPU state (freeze/thaw VRAM) around suspend/hibernate/resume. They work
 with the NVreg_PreserveVideoMemoryAllocations option above.
 ```
-
-
-# Next Steps
-
-- Test Hyprland from a TTY: `Ctrl+Alt+F3`, log in, type `Hyprland`. Errors show
-  here immediately; return to KDE with `Ctrl+Alt+F1/F2`.
-- If black screen or GBM errors: add `env = GBM_BACKEND,nvidia-drm` to
-  `~/.config/hypr/hyprland.lua`.
-- After reboot verify modeset persisted:
-  - `ls /dev/dri/` -> should list `renderD128` (AMD) and `renderD129` (NVIDIA)
-  - `cat /sys/module/nvidia_drm/parameters/modeset` -> should print `Y`
-
- Verify options took effect — run and check expectations:
-- ls /dev/dri/ → renderD128 (AMD) + renderD129 (NVIDIA)
-- cat /sys/module/nvidia_drm/parameters/modeset → Y
-- cat /proc/driver/nvidia/params | grep PreserveVideoMemoryAllocations → 1
-2. Test Hyprland from a TTY (safer than fighting SDDM): Ctrl+Alt+F3, log in, type Hyprland. Errors print there immediately.
-3. Return to KDE with Ctrl+Alt+F1/F2.
-4. Only if black screen / GBM errors appear → I add env = GBM_BACKEND,nvidia-drm to ~/.config/hypr/hyprland.lua (known NVIDIA rough edge).
