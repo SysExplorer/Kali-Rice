@@ -14,40 +14,34 @@
 - [x] Walker 
 - [x] Nautilius
 - [ ] Media app (Photos - Videos - Audio - Documents (pdf))
+- [ ] keyring
+- [ ] Clocks, Calculator/QT themeing/GTK Theming/Fonts
 
 
 ## Apps / Software to Consider
 
-| Software / Apps                                 | Function                                                                                                                                             |
-| ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Hyprland]]                                    | Compositor and Window Manager                                                                                                                        |
-| [[Waybar]]                                      | Status Bar (indicators or either open wofi or swaync center interactive controls)                                                                    |
-| [[Hypr Dock]]                                   |                                                                                                                                                      |
-| [[Wofi]] / [[Walker]]                           | Launcher, Menus and all list-based and prompt-based interactions                                                                                     |
-| Kitty                                           | Quick Terminal (+a quake mode with bind)                                                                                                             |
-| Wave                                            | Work Terminal                                                                                                                                        |
-| [[SwayNC]]                                      | Notification Daemon + Quick Actions / Control Center (toggles, sliders, mpris, calendar, uptime and System Stats)                                    |
-| wob                                             | Standalone OSD centered overlay for volume/brightness/mic-mute/theme changed/wallpaper changed (may ditched in favor of swaync manual Notifications) |
-| [[awww]]                                        | Wallpaper Manager                                                                                                                                    |
-| [[Matugen]] & waypaper                          | Dynamic Theme Engine + wallpaper UI                                                                                                                  |
-| [[Hyprlock & Hypridle]]                         | Lock Screen & Idle Management                                                                                                                        |
-| [[Cliphist]], wl-clipboard                      | Clipboard (Wofi-integrated)                                                                                                                          |
-| [[Nautilus]]                                    | File Manager                                                                                                                                         |
-| [[Flameshot]]                                   | Screenshot                                                                                                                                           |
-| [[OBS Studio]], wl-screenrec                    | Screen Recording                                                                                                                                     |
-| PipeWire, WirePlumber, pavucontrol              | Audio                                                                                                                                                |
-| NetworkManager, nmcli                           | Network                                                                                                                                              |
-| BlueZ, bluetoothctl                             | Bluetooth                                                                                                                                            |
-| [[hyprpolkitagent]]                             | Authentication                                                                                                                                       |
-| SDDM, greetd                                    | Login / Greeter                                                                                                                                      |
-| xdg-desktop-portal, xdg-desktop-portal-hyprland | Wayland Portal                                                                                                                                       |
-| Custom created icons (may switch to Papirus)    | Icon Theme                                                                                                                                           |
-| Neovim                                          | Text Editor                                                                                                                                          |
-| VS Code                                         | Code Editor (theme target)                                                                                                                           |
-| Opencode                                        | Coding Tool (theme target)                                                                                                                           |
-| Brave                                           | Coding Tool (theme target)                                                                                                                           |
-| Firefox                                         | Coding Tool (theme target)                                                                                                                           |
-| Obsidian                                        | Coding Tool (theme target)                                                                                                                           |
+| Software / Apps                    | Function                                                                                                          |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| [[Hyprland]]                       | Compositor and Window Manager                                                                                     |
+| [[Waybar]]                         | Status Bar (indicators or either open wofi or swaync center interactive controls)                                 |
+| [[Hypr Dock]]                      |                                                                                                                   |
+| [[Wofi]] / [[Walker]]              | Launcher, Menus and all list-based and prompt-based interactions                                                  |
+| [[SwayNC]]                         | Notification Daemon + Quick Actions / Control Center (toggles, sliders, mpris, calendar, uptime and System Stats) |
+| [[awww]]                           | Wallpaper Manager                                                                                                 |
+| [[Hyprlock & Hypridle]]            | Lock Screen & Idle Management                                                                                     |
+| [[Cliphist]], wl-clipboard         | Clipboard (Wofi-integrated)                                                                                       |
+| [[hyprpolkitagent]]                | Authentication                                                                                                    |
+| [[Flameshot]]                      | Screenshot                                                                                                        |
+| [[OBS Studio]], wl-screenrec       | Screen Recording                                                                                                  |
+| [[Matugen]] & waypaper             | Dynamic Theme Engine + wallpaper UI                                                                               |
+| [[Theme-switcher]]                 |                                                                                                                   |
+| Icons and Cursor themese           |                                                                                                                   |
+| SDDM                               | Login / Greeter                                                                                                   |
+| [[Nautilus]]                       | File Manager                                                                                                      |
+| wob                                | Standalone OSD centered overlay                                                                                   |
+| PipeWire, WirePlumber, pavucontrol | Audio                                                                                                             |
+| NetworkManager, nmcli              | Network                                                                                                           |
+| BlueZ, bluetoothctl                | Bluetooth                                                                                                         |
 
 ## Machine
 

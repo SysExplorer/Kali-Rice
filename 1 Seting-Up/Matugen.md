@@ -302,3 +302,5 @@ for kson: require(path/to/file)
 ```bash
 matugen -c  ~/.config/ricing/matugen/config.toml image ~/Pictures/Wallpapers/wallhaven-d8gygl.png --source-color-index 0 -m smart -b wal
 ```
+
+
