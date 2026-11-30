@@ -1,0 +1,208 @@
+{
+  "recentFiles": [
+    {
+      "basename": "README.md",
+      "path": "README.md.md"
+    },
+    {
+      "basename": "Linux Ricing Plan",
+      "path": "Linux Ricing Plan.md"
+    },
+    {
+      "basename": "Bash Script Ideas",
+      "path": "Tasks & Notes/Cyber Security Tasks/Bash Script Ideas.md"
+    },
+    {
+      "basename": "setup-sh-spec",
+      "path": "Tasks & Notes/setup-sh-spec.md"
+    },
+    {
+      "basename": "priorities",
+      "path": "Tasks & Notes/priorities.md"
+    },
+    {
+      "basename": "External Monitor Not Detected — Incident Report",
+      "path": "External Monitor Not Detected — Incident Report.md"
+    },
+    {
+      "basename": "Tasks Base",
+      "path": "Tasks & Notes/Tasks Base.base"
+    },
+    {
+      "basename": "System Wallpapers — Paths, Configs & Behavior",
+      "path": "System Wallpapers — Paths, Configs & Behavior.md"
+    },
+    {
+      "basename": "substack_draft_notes",
+      "path": "Tasks & Notes/Blog Tasks/substack_draft_notes.md"
+    },
+    {
+      "basename": "SELinux & AppArmor & TCP wrappers",
+      "path": "Tasks & Notes/Cyber Security Tasks/SELinux & AppArmor & TCP wrappers.md"
+    },
+    {
+      "basename": "4. WPA3",
+      "path": "Wifi/1. WiFi Cracking Guide/Protocols/4. WPA3.md"
+    },
+    {
+      "basename": "COORDINATION",
+      "path": "Wifi/COORDINATION.md"
+    },
+    {
+      "basename": "2. Deauthentication",
+      "path": "Wifi/1. WiFi Cracking Guide/Attacks/1. Multi-Protocol/2. Deauthentication.md"
+    },
+    {
+      "basename": "4. Handshake-Capture",
+      "path": "Wifi/1. WiFi Cracking Guide/Attacks/1. Multi-Protocol/4. Handshake-Capture.md"
+    },
+    {
+      "basename": "Tools Overview",
+      "path": "Wifi/WiFi Cracking Guide/Reference/Tools Overview.md"
+    },
+    {
+      "basename": "WiFi Cracking Guide",
+      "path": "Wifi/WiFi Cracking Guide/WiFi Cracking Guide.md"
+    },
+    {
+      "basename": "Before Recon - NIC, MAC and OpSec",
+      "path": "Wifi/WiFi Cracking Guide/Workflow/Before Recon - NIC, MAC and OpSec.md"
+    },
+    {
+      "basename": "Hidden SSID Discovery",
+      "path": "Wifi/WiFi Cracking Guide/Workflow/Hidden SSID Discovery.md"
+    },
+    {
+      "basename": "Password Cracking",
+      "path": "Wifi/WiFi Cracking Guide/Workflow/Password Cracking.md"
+    },
+    {
+      "basename": "Wordlist Generation",
+      "path": "Wifi/WiFi Cracking Guide/Workflow/Wordlist Generation.md"
+    },
+    {
+      "basename": "WPA2",
+      "path": "Wifi/WiFi Cracking Guide/Protocols/WPA2.md"
+    },
+    {
+      "basename": "Dictionary Attack",
+      "path": "Wifi/WiFi Cracking Guide/Attacks/WPA-WPA2/Dictionary Attack.md"
+    },
+    {
+      "basename": "PMKID Attack",
+      "path": "Wifi/WiFi Cracking Guide/Attacks/WPA-WPA2/PMKID Attack.md"
+    },
+    {
+      "basename": "Brute-Force Attack",
+      "path": "Wifi/WiFi Cracking Guide/Attacks/WPA-WPA2/Brute-Force Attack.md"
+    },
+    {
+      "basename": "Deauthentication",
+      "path": "Wifi/WiFi Cracking Guide/Attacks/WPA-WPA2/Deauthentication.md"
+    },
+    {
+      "basename": "Handshake Capture",
+      "path": "Wifi/WiFi Cracking Guide/Attacks/WPA-WPA2/Handshake Capture.md"
+    },
+    {
+      "basename": "WPA",
+      "path": "Wifi/WiFi Cracking Guide/Protocols/WPA.md"
+    },
+    {
+      "basename": "WPA3",
+      "path": "Wifi/WiFi Cracking Guide/Protocols/WPA3.md"
+    },
+    {
+      "basename": "Blogs Base",
+      "path": "Ethans trail/Main/Blogs Base.base"
+    },
+    {
+      "basename": "Just a VPN Login",
+      "path": "Cyber Security/CTF/CTF Write-ups/Just a VPN Login.md"
+    },
+    {
+      "basename": "Phase 0.2 - Bash Scripting for Automation",
+      "path": "Cyber Security/RoadMap/Stage 0 - IT and Security Foundation/Phase 0.2 - Bash Scripting for Automation.md"
+    },
+    {
+      "basename": "Phase 0.1 - Linux for Security Practitioners",
+      "path": "Cyber Security/RoadMap/Stage 0 - IT and Security Foundation/Phase 0.1 - Linux for Security Practitioners.md"
+    },
+    {
+      "basename": "Pentesting Roadmap - 2026-2027",
+      "path": "Cyber Security/Main/Pentesting Roadmap - 2026-2027.md"
+    },
+    {
+      "basename": "Playbook",
+      "path": "Cyber Security/CTF/Playbook.md"
+    },
+    {
+      "basename": "THM Digital Footprint CTF",
+      "path": "Cyber Security/CTF/CTF Write-ups/THM Digital Footprint CTF.md"
+    },
+    {
+      "basename": "Phase 0.3 - Python for Security Tools",
+      "path": "Cyber Security/RoadMap/Stage 0 - IT and Security Foundation/Phase 0.3 - Python for Security Tools.md"
+    },
+    {
+      "basename": "Terminal Conversions",
+      "path": "Cyber Security/CTF/CTF Write-ups/Terminal Conversions.md"
+    },
+    {
+      "basename": "THM W1seGuy CTF",
+      "path": "Cyber Security/CTF/CTF Write-ups/THM W1seGuy CTF.md"
+    },
+    {
+      "basename": "Troubleshooting and Edge Cases",
+      "path": "Wifi/WiFi Cracking Guide/Reference/Troubleshooting and Edge Cases.md"
+    },
+    {
+      "basename": "Command Cheatsheet",
+      "path": "Wifi/WiFi Cracking Guide/Reference/Command Cheatsheet.md"
+    },
+    {
+      "basename": "Full Workflow",
+      "path": "Wifi/Aircrack-ng Suite/Full Workflow.md"
+    },
+    {
+      "basename": "HomeLab Doc Update",
+      "path": "z__Main/HomeLab Doc Update.md"
+    },
+    {
+      "basename": "Aircrack-ng Suite",
+      "path": "Wifi/Aircrack-ng Suite/Aircrack-ng Suite.md"
+    },
+    {
+      "basename": "Quick Nmap guide",
+      "path": "z__Main/Quick Nmap guide.md"
+    },
+    {
+      "basename": "DNS&DHCP INCIDENT SUMMARY",
+      "path": "z__Main/DNS&DHCP INCIDENT SUMMARY.md"
+    },
+    {
+      "basename": "Emails Sheet",
+      "path": "z__Main/Emails Sheet.md"
+    },
+    {
+      "basename": "Guidelines for LLM in CTF & Pentesting",
+      "path": "Cyber Security/CTF/Guidelines for LLM in CTF & Pentesting.md"
+    },
+    {
+      "basename": "Writing Style Guide",
+      "path": "Ethans trail/Main/Writing Style Guide.md"
+    },
+    {
+      "basename": "Linux Ricing Plan",
+      "path": "Kali-Rice/Linux Ricing Plan.md"
+    },
+    {
+      "basename": "Git & GitHub",
+      "path": "Cyber Security/Learning rn/Git & GitHub.md"
+    }
+  ],
+  "omittedPaths": [],
+  "omittedTags": [],
+  "updateOn": "file-open",
+  "omitBookmarks": false
+}

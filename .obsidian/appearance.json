@@ -1,0 +1,12 @@
+{
+  "accentColor": "#c79c00",
+  "cssTheme": "AnuPpuccin",
+  "enabledCssSnippets": [
+    "image-align",
+    "auto-image-align"
+  ],
+  "theme": "system",
+  "nativeMenus": false,
+  "showViewHeader": true,
+  "showRibbon": true
+}
