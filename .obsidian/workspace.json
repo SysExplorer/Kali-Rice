@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bcacb46f19033b6f",
+        "id": "fa902dfd505e3861",
         "type": "tabs",
         "children": [
           {
-            "id": "d30ed58454ac9931",
+            "id": "a248043845908527",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,23 +20,8 @@
               "icon": "lucide-file",
               "title": "Linux Ricing Plan"
             }
-          },
-          {
-            "id": "c13cb91bdba37e06",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README.md"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -70,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Ricing",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -87,7 +72,7 @@
             "state": {
               "type": "bookmarks",
               "state": {
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
@@ -100,8 +85,8 @@
             "state": {
               "type": "recent-files",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "recent-files"
+              "icon": "clock",
+              "title": "Recent files"
             }
           }
         ]
@@ -117,7 +102,7 @@
       {
         "id": "5f91e866bc004165",
         "type": "tabs",
-        "dimension": 33.7037037037037,
+        "dimension": 32.22222222222222,
         "children": [
           {
             "id": "1f81fdcf9c17dc70",
@@ -135,7 +120,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tasks & Notes/Cyber Security Tasks/Bash Script Ideas.md",
+                "file": "Linux Ricing Plan.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,7 +181,7 @@
       {
         "id": "c4caabcbefeb86fc",
         "type": "tabs",
-        "dimension": 66.2962962962963,
+        "dimension": 67.77777777777779,
         "children": [
           {
             "id": "04eef4aa5fa3e55c",
@@ -204,7 +189,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Tasks & Notes/Cyber Security Tasks/Bash Script Ideas.md"
+                "file": "Linux Ricing Plan.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -240,7 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 343.8984375
+    "width": 356.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -257,48 +242,48 @@
       "portals:Open portals": false
     }
   },
-  "active": "c13cb91bdba37e06",
+  "active": "a248043845908527",
   "lastOpenFiles": [
-    "Linux Ricing Plan.md",
     "README.md.md",
-    "Tasks & Notes/setup-sh-spec.md",
-    "Tasks & Notes/Cyber Security Tasks/Bash Script Ideas.md",
-    "Tasks & Notes/priorities.md",
-    "External Monitor Not Detected — Incident Report.md",
-    "Tasks & Notes/Tasks Base.base",
-    "System Wallpapers — Paths, Configs & Behavior.md",
-    "Tasks & Notes/Blog Tasks/substack_draft_notes.md",
-    "Tasks & Notes/Cyber Security Tasks/SELinux & AppArmor & TCP wrappers.md",
-    "Tasks & Notes/Solaris.md",
-    "Tasks & Notes/VMware on Linux (kail).md",
-    "Wifi/Claims Verification.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/16. wifite/3. wifite Attack Selection.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/16. wifite/2. wifite Automation Workflow.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/16. wifite/1. wifite Overview.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/15. wifiphisher/3. wifiphisher Captive Portal Setup.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/15. wifiphisher/2. wifiphisher Attack Modules.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/15. wifiphisher/1. wifiphisher Overview.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/14. fluxion/2. fluxion Evil Twin Attack.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/14. fluxion/1. fluxion Overview.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/13. hostapd-wpe/2. hostapd-wpe Rogue AP Setup.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/13. hostapd-wpe/1. hostapd-wpe Overview.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/12. eaphammer/3. eaphammer Hashcat Integration.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/12. eaphammer/2. eaphammer Evil Twin.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/12. eaphammer/1. eaphammer Overview.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/11. pixiewps/2. pixiewps in a WPS Attack Chain.md",
-    "Wifi/1. WiFi Cracking Guide/Tools/3. Bettercap/sedNLgmS7",
+    "Linux Ricing Plan.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/9. tshark-tcpdump/1. Live Capture with tshark.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/7. bettercap/1. Deauthentication with bettercap.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/8. airgeddon/1. Deauthentication with airgeddon.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/6. hashcat/1. Mode 22000 with hashcat.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/3. hcxdumptool/2. Deauthentication with hcxdumptool.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/3. hcxdumptool/1. Capture Setup with hcxdumptool.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/5. hcxtools/1. Conversion with hcxtools.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/4. airodump-ng/1. Capture Locked Channel with airodump-ng.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/10. wifite/1. Deauthentication with wifite.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/1. aireplay-ng/1. Deauthentication with aireplay-ng.md",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/2. mdk4/1. Deauthentication with mdk4.md",
+    "Cybersecurity and Blog/Ethans trail/4. Cloud & Infrastructure/Virtualization & Containers/What Is Docker and How Is It Different from a Virtual Machine.md",
+    "Cybersecurity and Blog/Ethans trail/4. Cloud & Infrastructure/Virtualization & Containers/Containerization.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Writing Your First Bash Script.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Writing Scripts That Don’t Hang on Interactive Commands.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Using _if_ Statements and Conditionals in Bash Scripts.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/The awk command.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Standard input, output and Standard error.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Quoting, Expansion, and Special Syntax.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Pipe by Pipe Playbook for Bash Scripting.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Parsing Script Options with getopts.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Loops and Iteration in Bash.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Functions and Script Structure.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Scripting/Command Substitution & Constants.md",
+    "Cybersecurity and Blog/Ethans trail/1. Foundations/Linux/Wildcards and Regex - Two Ways Linux Thinks in Patterns.md.bak",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/9. tshark-tcpdump",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/8. airgeddon",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/7. bettercap",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/6. hashcat",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/5. hcxtools",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/4. airodump-ng",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/3. hcxdumptool",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/2. mdk4",
+    "Cybersecurity and Blog/Wifi/Attacks/9. Shared-Techniques/10. wifite",
     "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint/landmark-1763035881792.JPG",
     "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint/edited-house-1763031553617.jpg",
     "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint/landmark-1763035881792 (Copy).JPG",
     "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint/thmctfas.png",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Root_Me CTF/2_rootme_ctf.txt",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint/internal-docs-1769695301727.odt",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint/binary.txt",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Easy CTF/1_easy_ctf.txt",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Root_Me CTF",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Just a VPN Login",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Easy CTF",
-    "Cyber Security/CTF/CTF Files/Tryhackme/Digital Footprint",
     "Resources/Attachments/Blog Images/17-10-2026_10-59.png",
     "Resources/Attachments/Blog Images/17-10-2026_10-55.png",
     "Resources/Attachments/Blog Images/17-10-2026_10-54.png",
